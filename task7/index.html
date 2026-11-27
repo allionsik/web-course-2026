@@ -3,10 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Лента постов </title>
+    <title>Лента постов</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Дополнительное фоновое свечение для эффекта "Авроры" -->
+    <div class="bg-blob-3"></div>
+
     <header class="header">
         <h1>Лента постов</h1>
         <input type="text" id="searchInput" placeholder="Поиск по заголовку...">
@@ -14,11 +17,13 @@
 
     <main id="postsContainer" class="posts-container"></main>
 
+    <!-- Индикатор загрузки -->
     <div id="loader" class="loader hidden">
         <div class="spinner"></div>
         <p>Загрузка...</p>
     </div>
 
+    <!-- Сообщения о конце списка и ошибках -->
     <div id="endMessage" class="end-message hidden">Больше постов нет</div>
     <div id="errorMessage" class="error-message hidden"></div>
 
